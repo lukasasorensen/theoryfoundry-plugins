@@ -1,0 +1,36 @@
+{
+  "name": "theoryfoundry-cad",
+  "version": "0.21.5",
+  "description": "Connect your AI client to hosted TheoryFoundry CAD projects and browser rendering.",
+  "author": {
+    "name": "Lukas Sorensen"
+  },
+  "homepage": "https://3dai.theoryfoundry.com",
+  "license": "UNLICENSED",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "TheoryFoundry CAD",
+    "shortDescription": "Hosted CAD tools",
+    "longDescription": "Connect your AI client to hosted TheoryFoundry CAD projects and browser rendering.",
+    "developerName": "Lukas Sorensen",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://3dai.theoryfoundry.com",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg",
+    "supportURL": "https://3dai.theoryfoundry.com/support",
+    "privacyPolicyURL": "https://3dai.theoryfoundry.com/privacy",
+    "termsOfServiceURL": "https://3dai.theoryfoundry.com/terms"
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "demo_recording_url": "https://github.com/lukasasorensen/theoryfoundry-plugins/releases/download/v0.21.5/theoryfoundry-reviewer-walkthrough.mp4"
+      }
+    }
+  }
+}

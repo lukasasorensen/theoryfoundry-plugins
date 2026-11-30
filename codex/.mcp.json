@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "theoryfoundry-cad": {
+      "type": "http",
+      "url": "https://3dai.theoryfoundry.com/mcp",
+      "oauth": {
+        "clientId": "theoryfoundry-openai-plugin",
+        "callbackUrl": "http://127.0.0.1/callback"
+      },
+      "scopes": [
+        "cad:tools",
+        "offline_access"
+      ],
+      "tool_timeout_sec": 120,
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "provided",
+              "clientId": "theoryfoundry-openai-plugin",
+              "tokenEndpointAuthMethod": "none"
+            },
+            "baseScopes": [
+              "cad:tools",
+              "offline_access"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

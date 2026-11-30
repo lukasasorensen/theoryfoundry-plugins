@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "theoryfoundry-cad": {
+      "type": "http",
+      "url": "https://3dai.theoryfoundry.com/mcp",
+      "oauth": {
+        "scopes": "cad:tools offline_access"
+      }
+    }
+  }
+}

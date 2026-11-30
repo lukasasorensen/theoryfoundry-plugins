@@ -1,0 +1,14 @@
+{
+  "name": "theoryfoundry",
+  "owner": {
+    "name": "Lukas Sorensen"
+  },
+  "plugins": [
+    {
+      "name": "theoryfoundry-cad",
+      "source": "./claude",
+      "description": "Connect your AI client to hosted TheoryFoundry CAD projects and browser rendering.",
+      "version": "0.21.5"
+    }
+  ]
+}
